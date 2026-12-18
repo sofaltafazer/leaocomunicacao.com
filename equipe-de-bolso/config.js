@@ -1,7 +1,7 @@
 // Configuração das páginas da Equipe de Bolso. Atualize só aqui.
 window.EB = {
   agenda: "",          // link da página de agendamento do Google Agenda (embed). Vazio = mostra o aviso.
-  suporteWhats: "",    // número de suporte com DDI, só dígitos (ex.: 5521999999999). Vazio = esconde o botão.
+  suporteWhats: "5521968972623",    // número de suporte com DDI, só dígitos (ex.: 5521999999999). Vazio = esconde o botão.
   checkoutEquipe: "https://pay.hotmart.com/Y109040960I",  // link do checkout Hotmart da Equipe de Bolso
   checkoutEditor: "https://pay.hotmart.com/A109041021L",  // link do checkout Hotmart do Editor de Bolso
   pixel: ""            // ID do Pixel da Meta. Vazio = sem pixel.
