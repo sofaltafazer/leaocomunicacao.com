@@ -5,7 +5,7 @@ window.EB = {
   checkoutEquipe: "https://pay.hotmart.com/Y109040960I",  // link do checkout Hotmart da Equipe de Bolso
   checkoutConvite: "https://pay.hotmart.com/Y109040960I?off=7anbmbss&offDiscount=CONVITE",  // mesmo produto, cupom CONVITE 60,12% aplicado = R$ 997
   checkoutEditor: "https://pay.hotmart.com/A109041021L",  // link do checkout Hotmart do Editor de Bolso
-  pixel: "3573911906123002"  // Pixel Equipe de Bolso (BM Cozinha da Vó). Vazio = sem pixel.
+  pixel: "1479381730390245"  // Pixel Equipe de Bolso (BM Cozinha da Vó). Vazio = sem pixel.
 };
 (function(){var c=window.EB;
  if(c.pixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',c.pixel);fbq('track','PageView');if(/\/obrigado/.test(location.pathname))fbq('track','Purchase',{value:/convite/.test(location.search)?997:2500,currency:'BRL'});}
