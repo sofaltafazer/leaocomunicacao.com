@@ -196,7 +196,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <style>.fixo{display:none}@media(max-width:760px){.fixo{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;box-shadow:0 8px 30px rgba(0,0,0,.5)}body{padding-bottom:84px}}.duvida{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700}</style>
 </head>
 <body>
-<div style="background:#C6FF3D;color:#0B0D0A;text-align:center;font-weight:800;padding:10px 14px;font-size:15px">Convite especial: a Equipe de Bolso de R$ 2.500 por R$ 997, com cupom aplicado. <a href="#oferta" style="color:#0B0D0A">Ver a oferta ↓</a></div>
+<div style="background:#C6FF3D;color:#0B0D0A;text-align:center;font-weight:800;padding:10px 14px;font-size:15px">Convite especial: a Equipe de Bolso de R$ 2.500 por R$ 997, com cupom aplicado. Termina hoje às 23h59: <b class="eb-contador" style="font-variant-numeric:tabular-nums">--:--:--</b> <a href="#oferta" style="color:#0B0D0A">Ver a oferta ↓</a></div>
 
 <header class="top"><div class="wrap">
   <div class="logo"><img src="/equipe-de-bolso/img/simbolo.png" alt="" width="34" height="34" style="border-radius:8px">Equipe de Bolso</div>
@@ -356,6 +356,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
     <p class="note" style="margin:10px 0 0"><span style="background:#C6FF3D;color:#0B0D0A;font-weight:800;padding:4px 10px;border-radius:999px">Cupom CONVITE aplicado</span></p>
     <div style="font-size:22px;color:#9aa096;text-decoration:line-through;margin-top:10px">R$ 2.500</div>
     <div class="price">R$ 997</div>
+    <p style="margin:4px 0 10px;font-weight:800;color:#C6FF3D">O cupom termina hoje às 23h59 · faltam <span class="eb-contador" style="font-variant-numeric:tabular-nums">--:--:--</span></p>
     <p class="note" style="margin:0">pagamento único · ou 12x de R$ 103,11 no cartão pela Hotmart · condição válida só por este link</p>
     <ul class="check">
       <li><span><b>Call de instalação ao vivo</b> pelo Google Meet: você compartilha a tela e a gente instala junto, passo a passo</span></li>
@@ -427,5 +428,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   <span><a href="mailto:maycon@leaocomunicacao.com">maycon@leaocomunicacao.com</a> · <a href="../">leaocomunicacao.com</a></span>
 </div></footer>
 <a class="btn fixo" href="#oferta" data-checkout="checkoutConvite">Quero a minha Equipe de Bolso</a>
+<script>(function(){function t(){var n=new Date(),f=new Date(n);f.setHours(23,59,59,999);var d=Math.max(0,f-n),h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),x=Math.floor(d%6e4/1e3),p=function(v){return(v<10?'0':'')+v},txt=p(h)+':'+p(m)+':'+p(x);document.querySelectorAll('.eb-contador').forEach(function(e){e.textContent=txt;});}t();setInterval(t,1000);})();</script>
 </body>
 </html>
