@@ -1,0 +1,17 @@
+// Configuração das páginas da Equipe de Bolso. Atualize só aqui.
+window.EB = {
+  agenda: "",          // link da página de agendamento do Google Agenda (embed). Vazio = mostra o aviso.
+  suporteWhats: "",    // número de suporte com DDI, só dígitos (ex.: 5521999999999). Vazio = esconde o botão.
+  checkoutEquipe: "",  // link do checkout Hotmart da Equipe de Bolso
+  checkoutEditor: "",  // link do checkout Hotmart do Editor de Bolso
+  pixel: ""            // ID do Pixel da Meta. Vazio = sem pixel.
+};
+(function(){var c=window.EB;
+ if(c.pixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',c.pixel);fbq('track','PageView');}
+ document.addEventListener('DOMContentLoaded',function(){
+  var utm=location.search;
+  document.querySelectorAll('[data-checkout]').forEach(function(a){var u=c[a.dataset.checkout];if(u){a.href=u+(utm?(u.indexOf('?')<0?utm:'&'+utm.slice(1)):'');}});
+  document.querySelectorAll('[data-suporte]').forEach(function(a){if(c.suporteWhats){a.href='https://wa.me/'+c.suporteWhats+'?text='+encodeURIComponent(a.dataset.suporte);a.hidden=false;}});
+  var box=document.getElementById('agenda');if(box){if(c.agenda){box.innerHTML='<iframe src="'+c.agenda+'" title="Agenda da instalação" loading="lazy"></iframe>';box.hidden=false;}else{var av=document.getElementById('agenda-aviso');if(av)av.hidden=false;}}
+ });
+})();
