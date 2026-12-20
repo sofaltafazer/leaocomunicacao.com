@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maycon Leão | Por onde você quer começar?</title>
+<meta name="description" content="Conteúdo com IA para quem precisa começar no digital: contratar, Formando seu Sombra, Equipe de Bolso, Editor de Bolso e material grátis.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0D0A;--lime:#C8FF3D;--txt:#F4F4EF;--mut:#A9ADA3;--line:rgba(255,255,255,.10)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;
+       background-image:radial-gradient(900px 500px at 50% -10%,rgba(200,255,61,.10),transparent 60%)}
+  main{max-width:880px;margin:0 auto;padding:44px 20px 32px}
+  header{text-align:center;margin-bottom:30px}
+  .rec{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--mut);
+       border:1px solid var(--line);border-radius:99px;padding:6px 12px;margin-bottom:18px}
+  .rec i{width:9px;height:9px;border-radius:50%;background:#FF3B30;box-shadow:0 0 10px #FF3B30;animation:pisca 1.6s infinite}
+  @keyframes pisca{50%{opacity:.25}}
+  .foto{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--lime);display:block;margin:0 auto 14px}
+  h1{font-size:clamp(34px,7vw,58px);font-weight:900;letter-spacing:-.03em;color:var(--lime);line-height:1}
+  h2{font-size:clamp(24px,4.6vw,38px);font-weight:800;letter-spacing:-.02em;margin-top:8px}
+  .sub{color:var(--mut);font-size:15px;margin-top:10px}
+  nav{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:168px;padding:58px 20px 18px;
+        border-radius:18px;text-decoration:none;color:inherit;border:1px solid var(--line);overflow:hidden;
+        transition:transform .18s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.28)}
+  .num{position:absolute;top:18px;left:20px;font-size:12px;font-weight:700;letter-spacing:.1em;opacity:.7}
+  .seta{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1.5px solid currentColor;
+        display:grid;place-items:center;font-size:16px;opacity:.85}
+  .card h3{font-size:21px;font-weight:800;letter-spacing:-.01em;line-height:1.15;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+  .card p{font-size:14px;line-height:1.4;margin-top:6px;opacity:.85}
+  .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px;margin-bottom:10px;width:max-content}
+  .c1{background:var(--lime);color:#0B0D0A}
+  .c1 .tag{background:#0B0D0A;color:var(--lime)}
+  .c2{background:linear-gradient(160deg,#2A2108,#14110A);color:#FFE2A6;border-color:rgba(255,182,56,.35)}
+  .c2 .tag{background:#FFB638;color:#14110A}
+  .c3{background:linear-gradient(160deg,#10243D,#0B1626);color:#DCEBFF}
+  .c4{background:linear-gradient(160deg,#3A1C14,#22110C);color:#FFD9CC}
+  .c5{grid-column:1/-1;min-height:130px;background:#121511;color:var(--txt)}
+  .c5 .seta{color:var(--lime)}
+  .c5 .tag{background:rgba(200,255,61,.14);color:var(--lime)}
+  .prova{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:26px 0 6px;color:var(--mut);font-size:13px;text-align:center}
+  .prova b{display:block;color:var(--txt);font-size:20px;font-weight:800}
+  footer{display:flex;justify-content:space-between;color:#6E7268;font-size:12px;margin-top:26px}
+  footer a{color:#6E7268}
+  @media (max-width:640px){nav{grid-template-columns:1fr}.c5{grid-column:auto}.card{min-height:140px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="foto" src="foto.jpg" alt="Maycon Leão">
+    <span class="rec"><i></i>MAYCON LEÃO</span>
+    <h1>Conteúdo com IA</h1>
+    <h2>Por onde você quer começar?</h2>
+    <p class="sub">10 anos de TV. Hoje faço o conteúdo do Prof. Pablo Arruda com um escritório de IA.</p>
+  </header>
+
+  <nav aria-label="Escolha um caminho">
+    <a class="card c1" data-num="contratar" data-wa="Oi, Maycon! Quero contratar você para fazer o meu conteúdo." href="#">
+      <span class="num">01</span><span class="seta">→</span>
+      <span class="tag">Contratar</span>
+      <h3>Quero que você faça o meu conteúdo</h3>
+      <p>Gravação, edição e postagem. Conta o que você precisa e eu te respondo.</p>
+    </a>
+    <a class="card c2" href="/formando-seu-sombra/">
+      <span class="num">02</span><span class="seta">↗</span>
+      <h3>Formando seu Sombra</h3>
+      <p>Eu treino alguém da sua equipe para gravar o seu dia a dia e virar conteúdo.</p>
+    </a>
+    <a class="card c3" href="/equipe-de-bolso/">
+      <span class="num">03</span><span class="seta">↗</span>
+      <h3>Equipe de Bolso</h3>
+      <p>A sua equipe de conteúdo inteira, feita de IA, trabalhando no seu WhatsApp.</p>
+    </a>
+    <a class="card c4" href="/editor-de-bolso/">
+      <span class="num">04</span><span class="seta">↗</span>
+      <h3>Editor de Bolso</h3>
+      <p>Manda o vídeo bruto no WhatsApp e recebe editado, com legenda.</p>
+    </a>
+    <a class="card c5" data-wa="Oi, Maycon! Quero o Guia do Claude Code de graça." href="#">
+      <span class="num">05</span><span class="seta">✦</span>
+      <span class="tag">Grátis</span>
+      <h3>Guia do Claude Code para editar vídeo</h3>
+      <p>18 páginas, passo a passo, do começo ao primeiro vídeo editado pela IA. Chega no seu WhatsApp.</p>
+    </a>
+  </nav>
+
+  <div class="prova">
+    <div><b>246 mil</b>alcance no mesmo vídeo que tinha 55 mil</div>
+    <div><b>1 palestra</b>virou 30 cortes</div>
+    <div><b>90,5 mil</b>views no 1º Reels do Lucas</div>
+  </div>
+
+  <footer><span>© 2026 Leão Comunicação</span><a href="https://www.instagram.com/mayconleaotv/">@mayconleaotv</a></footer>
+</main>
+<script>
+  // Números do WhatsApp. Troque só aqui.
+  var WHATS = "5521968972623";        // suporte (mesmo da página da mentoria): material grátis
+  var WHATS_CONTRATAR = "5562994080118"; // celular do Maycon: contratar
+  var utm = location.search;
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = 'https://wa.me/' + (a.dataset.num === 'contratar' ? WHATS_CONTRATAR : WHATS) + '?text=' + encodeURIComponent(a.dataset.wa);
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+  if (utm) document.querySelectorAll('a[href^="/"]').forEach(function(a){ a.href = a.getAttribute('href') + utm; });
+</script>
+</body>
+</html>
