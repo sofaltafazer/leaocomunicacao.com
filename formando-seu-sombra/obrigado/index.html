@@ -1,6 +1,6 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08090B"><meta name="robots" content="noindex"><title>Compra confirmada | Formando seu Sombra</title><link rel="icon" href="/formando-seu-sombra/img/simbolo.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet"><script src="/formando-seu-sombra/config.js?v=1"></script>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08090B"><meta name="robots" content="noindex"><title>Compra confirmada | Formando seu Sombra</title><link rel="icon" href="/formando-seu-sombra/img/simbolo.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet"><script src="/formando-seu-sombra/config.js?v=3"></script>
 <style>
-:root{--bg:#08090B;--card:#111316;--line:rgba(255,255,255,.09);--ink:#F4F5F7;--muted:rgba(244,245,247,.68);--rec:#FF3B30;--ti:#9AA0A8}
+:root{--bg:#08090B;--card:#111316;--line:rgba(255,255,255,.09);--ink:#F4F5F7;--muted:rgba(244,245,247,.68);--rec:#FF3B30;--go:#22C55E;--go2:#16a34a;--ti:#9AA0A8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
 a{color:inherit}.wrap{max-width:900px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}
 .top{padding:16px 0;border-bottom:1px solid var(--line)}.logo{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none}.logo img{width:34px}
@@ -14,8 +14,9 @@ h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-.03em;margi
 .step::before{counter-increment:s;content:counter(s);position:absolute;left:24px;top:24px;width:40px;height:40px;border-radius:50%;background:var(--rec);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
 .step h3{margin:0 0 6px;font-size:20px}.step p{margin:0;color:var(--muted)}
 .tag{display:inline-block;background:var(--rec);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-left:6px;vertical-align:middle}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rec);color:#fff;font-weight:800;padding:15px 24px;border-radius:12px;text-decoration:none;margin-top:14px}.btn::before{content:"";width:9px;height:9px;border-radius:50%;background:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--go),var(--go2));color:#fff;font-weight:800;padding:15px 24px;border-radius:12px;text-decoration:none;margin-top:14px}.btn::before{content:"";width:9px;height:9px;border-radius:50%;background:#fff}
 .btn.ghost{background:transparent;border:1px solid var(--line)}.btn.ghost::before{background:var(--rec)}
+.save{display:inline-block;background:rgba(255,59,48,.12);border:1px solid rgba(255,59,48,.4);color:#ffb3ad;font-weight:700;font-size:15px;padding:8px 14px;border-radius:10px;margin-top:18px}
 .note{font-size:15px;color:var(--muted);margin-top:30px}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
 </style></head><body>
@@ -23,13 +24,14 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 <main><div class="wrap">
 <p class="kicker">Compra confirmada</p>
 <h1>Bem-vindo à mentoria. <b>Vamos formar o seu Sombra.</b></h1>
-<p class="lead">Os seus 3 meses começam agora. Faça estes 3 passos para a gente começar ainda esta semana.</p>
+<p class="lead">A sua compra foi confirmada e os seus 3 meses começam agora. Faça estes 3 passos para a gente começar.</p>
+<p class="save">Salve esta página nos favoritos: os próximos passos estão aqui.</p>
 <div class="steps">
 <div class="step"><h3>Me conte quem vai ser o seu Sombra</h3><p>Manda no WhatsApp o nome da pessoa da sua equipe que vai ser treinada e o melhor horário para começar.</p><a class="btn" data-suporte="Oi! Comprei a mentoria Formando seu Sombra. O meu Sombra vai ser:" hidden>Falar com o Maycon no WhatsApp</a></div>
 <div class="step"><h3>Agende a instalação da Equipe de Bolso <span class="tag">Brinde</span></h3><p>Cerca de 2 horas pelo Google Meet. Você compartilha a tela e a gente instala junto. Ninguém acessa o seu computador.</p><a class="btn ghost" href="/equipe-de-bolso/agendar/" data-agenda>Escolher o meu horário</a></div>
-<div class="step"><h3>Olhe o seu e-mail</h3><p>A Hotmart mandou o acesso à área de membros. Lá está o módulo "Comece por aqui" e o manual com o instalador da Equipe de Bolso.</p></div>
+<div class="step"><h3>Acesse a área de membros na Hotmart</h3><p>A Hotmart mandou um e-mail com o acesso (o mesmo e-mail que você usou na compra; olhe também o spam). Lá estão o módulo "Comece por aqui" e o manual com o instalador da Equipe de Bolso.</p><a class="btn ghost" href="https://consumer.hotmart.com/" target="_blank" rel="noopener">Entrar na Hotmart</a></div>
 </div>
-<p class="note">Garantia de 7 dias pela Hotmart, contados da compra.</p>
+<p class="note">Dúvidas ou problema com o acesso? Fale comigo pelo WhatsApp no passo 1. Garantia de 7 dias pela Hotmart, contados da compra.</p>
 </div></main>
-<footer><div class="wrap">Formando seu Sombra · Leão Comunicação · <a href="mailto:maycon@leaocomunicacao.com">maycon@leaocomunicacao.com</a></div></footer>
+<footer><div class="wrap">Formando seu Sombra · Leão Comunicação Ltda · CNPJ 41.296.597/0001-40 · <a href="mailto:maycon@leaocomunicacao.com">maycon@leaocomunicacao.com</a></div></footer>
 </body></html>
