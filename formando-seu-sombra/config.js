@@ -1,6 +1,6 @@
 // Configuração das páginas da mentoria Formando seu Sombra. Atualize só aqui.
 window.FS = {
-  checkout: "",                   // link do checkout Hotmart da mentoria (produto 9338973). Vazio = o botão abre o WhatsApp.
+  checkout: "https://pay.hotmart.com/K109073898L",                   // link do checkout Hotmart da mentoria (produto 9338973). Vazio = o botão abre o WhatsApp.
   suporteWhats: "5521968972623",  // número de suporte com DDI, só dígitos
   agendaBrinde: "/equipe-de-bolso/agendar/",  // agenda da instalação da Equipe de Bolso (o brinde)
   pixel: ""                       // ID do pixel da Meta para a mentoria. Vazio = sem pixel.
