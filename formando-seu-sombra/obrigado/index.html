@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08090B"><meta name="robots" content="noindex"><title>Compra confirmada | Formando seu Sombra</title><link rel="icon" href="/formando-seu-sombra/img/simbolo.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet"><script src="/formando-seu-sombra/config.js?v=3"></script>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08090B"><meta name="robots" content="noindex"><title>Compra confirmada | Formando seu Sombra</title><link rel="icon" href="/formando-seu-sombra/img/simbolo.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet"><script src="/formando-seu-sombra/config.js?v=4"></script>
 <style>
 :root{--bg:#08090B;--card:#111316;--line:rgba(255,255,255,.09);--ink:#F4F5F7;--muted:rgba(244,245,247,.68);--rec:#FF3B30;--go:#22C55E;--go2:#16a34a;--ti:#9AA0A8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
@@ -18,20 +18,84 @@ h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-.03em;margi
 .btn.ghost{background:transparent;border:1px solid var(--line)}.btn.ghost::before{background:var(--rec)}
 .save{display:inline-block;background:rgba(255,59,48,.12);border:1px solid rgba(255,59,48,.4);color:#ffb3ad;font-weight:700;font-size:15px;padding:8px 14px;border-radius:10px;margin-top:18px}
 .note{font-size:15px;color:var(--muted);margin-top:30px}
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,34px);margin-top:36px}
+.quiz h2{margin:0 0 6px;font-size:clamp(24px,3.4vw,32px);letter-spacing:-.02em}.quiz>p{color:var(--muted);margin:0 0 22px}
+.q{margin-bottom:20px}.q label.t{display:block;font-weight:700;margin-bottom:8px}
+.q input[type=text],.q textarea,.q select{width:100%;background:#0b0c0f;border:1px solid var(--line);border-radius:12px;color:var(--ink);font:inherit;font-size:16px;padding:12px 14px}
+.q textarea{min-height:84px;resize:vertical}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opts label{display:flex;gap:10px;align-items:flex-start;background:#0b0c0f;border:1px solid var(--line);border-radius:12px;padding:11px 13px;cursor:pointer;font-size:15.5px}
+.opts input{accent-color:var(--go);margin-top:4px}
+.opts label:has(input:checked){border-color:var(--go);background:rgba(34,197,94,.08)}
+.prog{height:6px;background:#1a1c20;border-radius:9px;margin:0 0 24px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--go);transition:width .3s}
+.quiz button{border:0;cursor:pointer;font:inherit}
+.ok{display:none;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.4);border-radius:14px;padding:16px 18px;margin-top:16px}
+.erro{color:#ffb3ad;font-size:15px;display:none;margin-top:10px}
+.y27{display:inline-block;font-family:"JetBrains Mono",monospace;font-weight:700;color:#fff;background:var(--rec);border-radius:8px;padding:2px 10px}
+@media(max-width:640px){.opts{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
 </style></head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/formando-seu-sombra/"><img src="/formando-seu-sombra/img/simbolo.png" alt="">Formando seu Sombra</a></div></header>
 <main><div class="wrap">
 <p class="kicker">Compra confirmada</p>
-<h1>Bem-vindo à mentoria. <b>Vamos formar o seu Sombra.</b></h1>
-<p class="lead">A sua compra foi confirmada e os seus 3 meses começam agora. Faça estes 3 passos para a gente começar.</p>
+<h1>Parabéns pela decisão. <b>Você escolheu não ficar para trás.</b></h1>
+<p class="lead"><span class="y27">2027</span> é o ano em que o digital separa quem cresce de quem fica parado: ou você está no digital, ou está fora do jogo. Você acabou de escolher estar dentro.</p>
+<p class="lead">A partir de agora você não está sozinho. Começa a sua formação e, junto com ela, 3 meses de acompanhamento comigo. Faça estes 3 passos para a gente começar.</p>
 <p class="save">Salve esta página nos favoritos: os próximos passos estão aqui.</p>
-<div class="steps">
-<div class="step"><h3>Me conte quem vai ser o seu Sombra</h3><p>Manda no WhatsApp o nome da pessoa da sua equipe que vai ser treinada e o melhor horário para começar.</p><a class="btn" data-suporte="Oi! Comprei a mentoria Formando seu Sombra. O meu Sombra vai ser:" hidden>Falar com o Maycon no WhatsApp</a></div>
-<div class="step"><h3>Agende a instalação da Equipe de Bolso <span class="tag">Brinde</span></h3><p>Cerca de 2 horas pelo Google Meet. Você compartilha a tela e a gente instala junto. Ninguém acessa o seu computador.</p><a class="btn ghost" href="/equipe-de-bolso/agendar/" data-agenda>Escolher o meu horário</a></div>
+
+<form class="quiz" id="quiz" novalidate>
+  <h2>1. Quero conhecer você antes do primeiro encontro</h2>
+  <p>Leva 2 minutos. As respostas chegam direto no meu WhatsApp e eu preparo o nosso encontro em cima delas.</p>
+  <div class="prog"><i id="bar"></i></div>
+  <div class="q"><label class="t" for="nome">Seu nome</label><input type="text" id="nome" name="Nome" autocomplete="name" required></div>
+  <div class="q"><label class="t" for="ig">Seu Instagram</label><input type="text" id="ig" name="Instagram" placeholder="@seuperfil" required></div>
+  <div class="q"><span class="t" style="display:block;font-weight:700;margin-bottom:8px">Qual é a sua área?</span><div class="opts">
+    <label><input type="radio" name="Área" value="Advocacia" required>Advocacia</label>
+    <label><input type="radio" name="Área" value="Contabilidade">Contabilidade</label>
+    <label><input type="radio" name="Área" value="Medicina / saúde">Medicina / saúde</label>
+    <label><input type="radio" name="Área" value="Empresa / outro negócio">Empresa / outro negócio</label>
+  </div></div>
+  <div class="q"><label class="t" for="esc">Como funciona o seu escritório ou empresa hoje?</label><textarea id="esc" name="Como funciona o escritório" placeholder="Ex.: escritório de direito de família, atendo presencial e online, foco em planejamento sucessório" required></textarea></div>
+  <div class="q"><span class="t" style="display:block;font-weight:700;margin-bottom:8px">Quantas pessoas trabalham com você?</span><div class="opts">
+    <label><input type="radio" name="Pessoas no time" value="Só eu" required>Só eu</label>
+    <label><input type="radio" name="Pessoas no time" value="2 a 5">2 a 5</label>
+    <label><input type="radio" name="Pessoas no time" value="6 a 15">6 a 15</label>
+    <label><input type="radio" name="Pessoas no time" value="Mais de 15">Mais de 15</label>
+  </div></div>
+  <div class="q"><label class="t" for="sombra">Quem vai ser o seu Sombra? (nome e função hoje)</label><input type="text" id="sombra" name="Sombra" placeholder="Ex.: Ana, minha secretária" required></div>
+  <div class="q"><span class="t" style="display:block;font-weight:700;margin-bottom:8px">Em que momento do digital você está?</span><div class="opts">
+    <label><input type="radio" name="Momento no digital" value="Não posto nada" required>Não posto nada</label>
+    <label><input type="radio" name="Momento no digital" value="Posto de vez em quando, sem constância">Posto de vez em quando, sem constância</label>
+    <label><input type="radio" name="Momento no digital" value="Posto toda semana, mas não cresce">Posto toda semana, mas não cresce</label>
+    <label><input type="radio" name="Momento no digital" value="Já cresço e quero escalar">Já cresço e quero escalar</label>
+  </div></div>
+  <div class="q"><label class="t" for="obj">O que você quer conquistar com o digital nos próximos meses?</label><textarea id="obj" name="Objetivo" placeholder="Ex.: ser conhecido na minha cidade, atrair clientes de planejamento, lançar um curso" required></textarea></div>
+  <button class="btn" type="submit">Enviar no WhatsApp</button>
+  <p class="erro" id="erro">Falta responder alguma pergunta.</p>
+  <div class="ok" id="ok"><b>Recebi!</b> Se o WhatsApp não abriu, <a id="reabrir" href="#" target="_blank" rel="noopener">toque aqui</a>. Agora escolha o horário do nosso primeiro encontro no passo 2.</div>
+</form>
+
+<div class="steps" style="counter-reset:s 1">
+<div class="step" id="passo2"><h3>Agende o primeiro encontro e a instalação da Equipe de Bolso <span class="tag">Brinde</span></h3><p>Cerca de 2 horas pelo Google Meet, com você e o seu Sombra. A gente se conhece, alinha o plano e instala a Equipe de Bolso junto. Ninguém acessa o seu computador.</p><a class="btn" href="/equipe-de-bolso/agendar/" data-agenda>Escolher o meu horário</a></div>
 <div class="step"><h3>Acesse a área de membros na Hotmart</h3><p>A Hotmart mandou um e-mail com o acesso (o mesmo e-mail que você usou na compra; olhe também o spam). Lá estão o módulo "Comece por aqui" e o manual com o instalador da Equipe de Bolso.</p><a class="btn ghost" href="https://consumer.hotmart.com/" target="_blank" rel="noopener">Entrar na Hotmart</a></div>
 </div>
-<p class="note">Dúvidas ou problema com o acesso? Fale comigo pelo WhatsApp no passo 1. Garantia de 7 dias pela Hotmart, contados da compra.</p>
+<p class="note">Dúvidas ou problema com o acesso? <a data-suporte="Oi! Comprei a formação Formando seu Sombra e tenho uma dúvida." hidden>Fale comigo pelo WhatsApp</a>. Garantia de 7 dias pela Hotmart, contados da compra.</p>
 </div></main>
 <footer><div class="wrap">Formando seu Sombra · Leão Comunicação Ltda · CNPJ 41.296.597/0001-40 · <a href="mailto:maycon@leaocomunicacao.com">maycon@leaocomunicacao.com</a></div></footer>
+<script>
+(function(){var f=document.getElementById('quiz'),bar=document.getElementById('bar');
+function req(){return [...f.querySelectorAll('[required]')].map(function(e){return e.type==='radio'?e.name:e.id}).filter(function(v,i,a){return a.indexOf(v)===i});}
+function filled(k){var r=f.querySelector('input[type=radio][name="'+k+'"]');if(r)return !!f.querySelector('input[name="'+k+'"]:checked');var e=document.getElementById(k);return e&&e.value.trim()!=='';}
+function upd(){var r=req(),n=r.filter(filled).length;bar.style.width=(100*n/r.length)+'%';}
+f.addEventListener('input',upd);f.addEventListener('change',upd);
+f.addEventListener('submit',function(e){e.preventDefault();var r=req();if(!r.every(filled)){document.getElementById('erro').style.display='block';return;}
+ document.getElementById('erro').style.display='none';
+ var d=new FormData(f),t='Oi, Maycon! Comprei a formação Formando seu Sombra. Minhas respostas:\n';
+ d.forEach(function(v,k){t+='\n*'+k+':* '+v;});
+ var u='https://wa.me/'+((window.FS&&FS.suporteWhats)||'5521968972623')+'?text='+encodeURIComponent(t);
+ document.getElementById('reabrir').href=u;document.getElementById('ok').style.display='block';
+ window.open(u,'_blank');
+ setTimeout(function(){document.getElementById('passo2').scrollIntoView({behavior:'smooth',block:'center'});},600);
+});})();
+</script>
 </body></html>
