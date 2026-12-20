@@ -83,6 +83,7 @@ h1{font-size:clamp(34px,5.2vw,60px);font-weight:800;margin:0 auto 14px;max-width
 .card h3{font-size:20px;font-weight:700;margin-bottom:8px}
 .card p{color:var(--muted);font-size:15.5px;margin:0}
 .card ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:15.5px}.card li{margin-bottom:6px}
+.players{margin-top:34px}.players h3.pt{font-size:22px;font-weight:700;margin-bottom:6px}.players .pl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.players .card a{color:var(--text,#fff);text-decoration:none}.players .card .at{display:inline-block;margin-top:12px;font-size:14px;color:#22c55e;font-weight:600}.players .nota{font-size:13px;color:var(--muted);margin-top:12px;font-style:italic}
 .vs .old h3{color:var(--ti)}.vs .new{border-color:rgba(34,197,94,.45);background:linear-gradient(160deg,#0f1a13,#111316)}
 .punch{font-size:clamp(22px,2.8vw,30px);font-weight:800;letter-spacing:-.02em;margin-top:36px}
 .punch b{color:var(--rec)}
@@ -167,7 +168,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 @media (max-width:900px){.agents{grid-template-columns:1fr 1fr}.igs{grid-template-columns:1fr}.seals{grid-template-columns:1fr 1fr}.auth{grid-template-columns:1fr 1fr 1fr}}
 .fixo{display:none}
 @media (max-width:900px){
- .split,.founder,.proof,.vs,.got,.who2,.guarantee{grid-template-columns:1fr}
+ .split,.founder,.proof,.vs,.players .pl,.got,.who2,.guarantee{grid-template-columns:1fr}
  .gal{grid-template-columns:1fr 1fr}.gal .wide{grid-column:span 2}.tl{grid-template-columns:1fr}
  .badges{grid-template-columns:1fr 1fr}
  .founder img{max-width:280px}.seal{margin:0 auto}.guarantee{text-align:center}
@@ -286,6 +287,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
     <div class="card new"><h3>O jeito que funciona agora</h3>
       <ul><li>O seu dia de trabalho vira o conteúdo</li><li>A conversa com o cliente, a reunião, o corredor, o carro</li><li>Gente real, com qualidade de imagem e som</li><li>Você continua trabalhando. Alguém registra.</li></ul>
     </div>
+  </div>
+  <div class="players">
+    <h3 class="pt">Os grandes do mercado já estão jogando esse jogo.</h3>
+    <p class="lead" style="margin:0">Eles não param a agenda para gravar. Alguém acompanha a rotina e o dia de trabalho vira conteúdo, todo dia.</p>
+    <div class="pl">
+      <div class="card"><h3>Rafael Furlanetti</h3><p>Sócio da XP. Conteúdo todo dia, captado na própria rotina de trabalho, sem parar para gravar.</p><a class="at" href="https://www.instagram.com/rafaelfurla/" target="_blank" rel="noopener">@rafaelfurla ↗</a></div>
+      <div class="card"><h3>Alfredo Soares</h3><p>Cofundador do G4 Educação. O dia a dia dele vira conteúdo enquanto acontece; ele não para a agenda para produzir.</p><a class="at" href="https://www.instagram.com/alfredosoares/" target="_blank" rel="noopener">@alfredosoares ↗</a></div>
+    </div>
+    <p class="nota">(Eles não são meus clientes. Estão aqui porque são grandes nomes do mercado que já fazem isso, e mostram para onde o conteúdo está indo.)</p>
   </div>
   <p class="punch">Ou você aparece com a sua rotina real, <b>ou alguém do seu mercado aparece no seu lugar.</b></p>
 </div></section>
